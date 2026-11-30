@@ -1,0 +1,40 @@
+/*
+  Design tokens taken from our Canva prototype ("What Goes Where").
+  Use these variables instead of typing colours directly, so the whole app stays consistent.
+*/
+:root {
+  /* Brand */
+  --navy: #102a43;          /* header bar, dark buttons */
+  --heading: #1b3a57;       /* page titles, card titles */
+  --blue: #0f66a6;          /* primary buttons */
+  --blue-hover: #0c5489;
+  --red: #c8102e;           /* City of Calgary accent, map pins, warnings */
+  --green: #2e8b57;         /* success, "Likely match" text */
+  --amber: #b26a00;         /* condition warnings */
+
+  /* Surfaces */
+  --bg: #eef2f6;            /* page background */
+  --surface: #ffffff;       /* cards */
+  --help-bg: #e6f1fa;       /* "Still unsure?" / "Not the right item?" panels */
+  --help-border: #cfe0ee;
+  --placeholder: #dfe5eb;   /* image placeholders */
+  --map: #dce8de;           /* map placeholder */
+  --warning-bg: #fff4e0;
+  --warning-border: #f3d29a;
+
+  /* Text */
+  --text: #1f2d3a;
+  --text-muted: #5a6b7b;
+  --border: #dce3ea;
+
+  /* Cart colours (always pair with an icon + text, never colour alone) */
+  --cart-blue: #0f66a6;
+  --cart-green: #2e7d32;
+  --cart-black: #222b33;
+
+  /* Layout */
+  --page-max: 1120px;
+  --gap: 16px;
+  --radius: 0px;            /* our prototype uses square corners */
+  --font: "Helvetica Neue", Arial, Helvetica, sans-serif;
+}

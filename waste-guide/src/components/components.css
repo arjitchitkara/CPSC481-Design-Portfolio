@@ -1,0 +1,343 @@
+/* ---------- Header ---------- */
+.header {
+  background: var(--navy);
+  color: #fff;
+}
+.header__inner {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.header__brand {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  text-decoration: none;
+  color: #fff;
+}
+.header__city {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  position: relative;
+  padding-bottom: 7px;
+}
+.header__city::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 26px;
+  height: 3px;
+  background: var(--red);
+}
+.header__app {
+  font-size: 13px;
+  font-weight: 700;
+}
+.header__nav {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+  font-size: 13px;
+}
+.header__nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 4px 2px;
+}
+.header__nav a:hover {
+  text-decoration: underline;
+}
+.header__dot {
+  opacity: 0.7;
+}
+
+@media (max-width: 720px) {
+  .header__inner {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 18px;
+  }
+  .header__brand {
+    gap: 12px;
+  }
+  .header__city {
+    font-size: 15px;
+  }
+  .header__app {
+    font-size: 12px;
+  }
+  .header__nav {
+    width: 100%;
+    justify-content: flex-end;
+    font-size: 12px;
+  }
+}
+
+/* ---------- Page layout ---------- */
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+.page__head {
+  margin-bottom: 24px;
+}
+.page__title {
+  font-size: 36px;
+}
+.page__title--hero {
+  font-size: 48px;
+}
+.page__subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 6px;
+}
+@media (max-width: 720px) {
+  .page {
+    padding: 20px 18px 32px;
+  }
+  .page__title {
+    font-size: 26px;
+  }
+  .page__title--hero {
+    font-size: 32px;
+  }
+  .page__subtitle {
+    font-size: 12px;
+  }
+}
+
+/* ---------- Button ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px; /* big enough to tap */
+  padding: 10px 22px;
+  border: 0;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn--primary {
+  background: var(--blue);
+  color: #fff;
+}
+.btn--primary:hover {
+  background: var(--blue-hover);
+}
+.btn--dark {
+  background: var(--navy);
+  color: #fff;
+}
+.btn--dark:hover {
+  background: #0a1c2e;
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+}
+.btn--full {
+  width: 100%;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+@media (max-width: 720px) {
+  .btn {
+    width: 100%;
+  }
+}
+
+/* ---------- Card ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.card__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.card__title {
+  font-size: 20px;
+}
+@media (max-width: 720px) {
+  .card {
+    padding: 16px;
+  }
+  .card__title {
+    font-size: 17px;
+  }
+}
+
+/* ---------- Icon badge (the small circles: ✓ ? ▣ AI) ---------- */
+.icon-badge {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--help-bg);
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-badge--red {
+  color: var(--red);
+}
+
+/* ---------- Help panel ("Still unsure?" / "Not the right item?") ---------- */
+.help-panel {
+  background: var(--help-bg);
+  border: 1px solid var(--help-border);
+  padding: 22px;
+}
+.help-panel__title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+.help-panel__text {
+  font-size: 14px;
+}
+.help-panel__actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.help-panel--row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.help-panel--row .help-panel__actions {
+  margin: 0 0 0 auto;
+}
+@media (max-width: 720px) {
+  .help-panel--row {
+    display: block;
+  }
+  .help-panel--row .help-panel__actions {
+    margin-top: 14px;
+  }
+}
+
+/* ---------- Image placeholder ---------- */
+.placeholder {
+  background: var(--placeholder);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--text);
+  padding: 12px;
+}
+
+/* ---------- Search bar ---------- */
+.search-bar {
+  display: flex;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 6px;
+  gap: 6px;
+}
+.search-bar__input {
+  flex: 1;
+  border: 0;
+  padding: 10px 12px;
+  font-size: 15px;
+  background: transparent;
+  color: var(--text);
+  min-width: 0;
+}
+.search-bar__input:focus {
+  outline: none;
+}
+.search-bar:focus-within {
+  outline: 3px solid var(--blue);
+  outline-offset: 1px;
+}
+@media (max-width: 720px) {
+  .search-bar {
+    flex-direction: column;
+  }
+}
+
+/* ---------- Warning / notice ---------- */
+.notice {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 16px;
+  border: 1px solid var(--warning-border);
+  background: var(--warning-bg);
+  font-size: 14px;
+}
+.notice__icon {
+  font-weight: 700;
+  color: var(--amber);
+}
+.notice--danger {
+  background: #fdecee;
+  border-color: #f3b8c1;
+}
+.notice--danger .notice__icon {
+  color: var(--red);
+}
+
+/* ---------- Cart badge ---------- */
+.cart-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.cart-badge--blue {
+  background: var(--cart-blue);
+}
+.cart-badge--green {
+  background: var(--cart-green);
+}
+.cart-badge--black {
+  background: var(--cart-black);
+}
+.cart-badge--dropoff {
+  background: var(--red);
+}
+
+/* ---------- Under development stub ---------- */
+.stub {
+  border: 2px dashed var(--border);
+  background: var(--surface);
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted);
+}
+.stub strong {
+  color: var(--heading);
+}

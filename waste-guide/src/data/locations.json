@@ -1,0 +1,38 @@
+[
+  {
+    "id": "east-calgary",
+    "name": "East Calgary Eco Centre",
+    "address": "17 Avenue SE · Calgary, Alberta",
+    "distanceKm": 3.1,
+    "openToday": true,
+    "hours": "Open today 8 a.m.–5 p.m.",
+    "accepts": "Accepts used motor oil, filters, containers, furniture and other household hazardous waste.",
+    "note": "Bring proof of Calgary residency. Staff will direct you at the site.",
+    "mapPosition": { "x": 18, "y": 30 },
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=East+Calgary+Eco+Centre"
+  },
+  {
+    "id": "spyhill",
+    "name": "Spyhill Eco Centre",
+    "address": "Northwest Calgary · Calgary, Alberta",
+    "distanceKm": 4.2,
+    "openToday": true,
+    "hours": "Open today 8 a.m.–5 p.m.",
+    "accepts": "Accepts used motor oil, filters, containers, furniture and other household hazardous waste.",
+    "note": "Bring proof of Calgary residency. Staff will direct you at the site.",
+    "mapPosition": { "x": 66, "y": 30 },
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Spyhill+Eco+Centre+Calgary"
+  },
+  {
+    "id": "shepard",
+    "name": "Shepard Eco Centre",
+    "address": "Southeast Calgary · Calgary, Alberta",
+    "distanceKm": 5.3,
+    "openToday": true,
+    "hours": "Open today 8 a.m.–5 p.m.",
+    "accepts": "Accepts used motor oil, filters, containers, furniture and other household hazardous waste.",
+    "note": "Bring proof of Calgary residency. Staff will direct you at the site.",
+    "mapPosition": { "x": 42, "y": 62 },
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Shepard+Eco+Centre+Calgary"
+  }
+]
