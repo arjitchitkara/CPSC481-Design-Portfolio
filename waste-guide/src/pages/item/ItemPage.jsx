@@ -13,6 +13,8 @@ import {
 } from "../../components";
 import { getItem } from "../../data";
 import NotFoundPage from "../NotFoundPage.jsx";
+import ItemPicture from "./ItemPicture.jsx";
+import CartDiagram from "./CartDiagram.jsx";
 
 export default function ItemPage() {
   const { id } = useParams();
@@ -46,12 +48,12 @@ export default function ItemPage() {
       <div className="grid-2">
         <Card title="Preparation" icon="✓">
           <p>{item.preparation}</p>
-          <ImagePlaceholder label={item.prepImageLabel} />
+          <ItemPicture item={item} />
         </Card>
 
         <Card title="Where it goes" icon="▣">
           <p>{item.whereItGoes}</p>
-          <ImagePlaceholder label={item.whereImageLabel} />
+          <CartDiagram item={item} />
         </Card>
       </div>
 
