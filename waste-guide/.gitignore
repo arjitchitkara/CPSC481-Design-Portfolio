@@ -24,7 +24,7 @@ dist-ssr
 *.sw?
 
 # Flask backend
-#server/.env #leaving this in for ease of development, but should be removed for production
+server/.env
 server/venv/
 server/.venv/
 __pycache__/
