@@ -1,0 +1,37 @@
+.page:has(> .home-content) > .page__head {
+  text-align: center;
+}
+
+.home-content {
+  max-width: 660px;
+  margin-inline: auto;
+}
+
+.home-actions {
+  margin-top: 32px;
+}
+
+.home-action {
+  text-decoration: none;
+}
+
+.home-action .card {
+  height: 100%;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.home-action:is(:hover, :focus-visible) .card {
+  background-color: var(--help-bg);
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-action .card {
+    transition: none;
+  }
+
+  .home-action:is(:hover, :focus-visible) .card {
+    transform: none;
+  }
+}

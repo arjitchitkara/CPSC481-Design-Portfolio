@@ -1,6 +1,6 @@
 /*
   Calls to our Flask backend (server/app.py).
-  In development, Vite forwards anything starting with /api to Flask on port 5000
+  In development, Vite forwards anything starting with /api to Flask on port 5001
   (see vite.config.js), so we never hard-code the server address.
 */
 
@@ -25,7 +25,9 @@ export async function sendChatMessage(message, history = [], itemId = null) {
       body: JSON.stringify({ message, history, itemId }),
     });
     if (!res.ok) throw new Error(`Server error ${res.status}`);
-    return await res.json();
+    const result = await res.json();
+    if (typeof result?.reply !== "string") throw new Error("Invalid chat response");
+    return result;
   } catch {
     // Flask is not running or the network failed. Show a friendly message
     // instead of breaking the page (good for the heuristic evaluation too).
@@ -36,4 +38,26 @@ export async function sendChatMessage(message, history = [], itemId = null) {
       source: "offline",
     };
   }
+}
+
+export async function identifyPhoto(photo, signal) {
+  const body = new FormData();
+  body.append("photo", photo);
+
+  let res;
+  let result;
+  try {
+    res = await fetch("/api/identify", { method: "POST", body, signal });
+    result = await res.json();
+  } catch {
+    throw new Error("Photo identification is unavailable right now. Try again or search by name.");
+  }
+
+  if (!res.ok) {
+    throw new Error(result.error || "We couldn't process that photo. Try again.");
+  }
+  if (result.itemId !== null && typeof result.itemId !== "string") {
+    throw new Error("We couldn't read the photo result. Try again.");
+  }
+  return result.itemId;
 }

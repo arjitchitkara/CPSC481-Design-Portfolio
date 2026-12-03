@@ -22,7 +22,7 @@ Open the link it prints (usually http://localhost:5173).
 
 ## Run the backend
 
-You need Python 3.10 or newer. Only needed when working on or testing the AI chat. Use a second terminal.
+You need Python 3.10 or newer. Use a second terminal for the chat and photo backend.
 
 ```bash
 cd server
@@ -76,7 +76,9 @@ Returns:
 - `source` is `"ai"`, `"scripted"` (no AI used) or `"offline"` (Flask not running, sent by `api.js`).
 - An empty or too-long message returns status 400 with `{ "error": "..." }`.
 
-To connect a real AI, edit `server/ai_provider.py` (instructions are at the top of that file). The prompt with our City data is already written in `build_system_prompt()`.
+Set `AI_API_KEY` in `server/.env` to a Gemini API key and restart Flask. The default model is `gemini-3.1-flash-lite`. Set `AI_MODEL` if you need another Gemini model that supports images and structured output.
+
+Open `/ai?item=pizza-box` for a chat with item context, or `/identify` to upload a photo. The photo endpoint accepts a multipart `photo` field with one JPEG, PNG or WebP image up to 8 MB. Flask prepares the image and sends it to Google Gemini. A recognized catalog item goes to its confirmation page. An uncertain result offers retry, search, and chat. Photo identification requires a working API key.
 
 ## Git workflow
 
