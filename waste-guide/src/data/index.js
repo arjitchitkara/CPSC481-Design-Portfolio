@@ -19,6 +19,7 @@
     warning          optional { type: "warning" | "danger", text }
 */
 import items from "./items.json";
+import cityIndex from "./city-index.json";
 import locations from "./locations.json";
 
 export function getAllItems() {
@@ -29,19 +30,115 @@ export function getItem(id) {
   return items.find((item) => item.id === id) || null;
 }
 
-/**
- * Basic search on name + synonyms. The Search person can improve this
- * (typo tolerance, ranking, etc.) without touching any page.
- */
+const STOP_WORDS = new Set([
+  "a", "an", "and", "away", "can", "do", "does", "for", "get", "go",
+  "goes", "how", "i", "in", "is", "it", "my", "of", "put", "recycle",
+  "recycling", "rid", "the", "this", "throw", "to", "what", "where",
+  "with", "dispose", "disposal",
+]);
+
+function normalize(value) {
+  return String(value ?? "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/\s+/g, " ");
+}
+
+function stem(word) {
+  if (word.length > 4 && word.endsWith("ies")) return `${word.slice(0, -3)}y`;
+  if (word.length > 4 && word.endsWith("es")) return word.slice(0, -2);
+  if (word.length > 3 && word.endsWith("s")) return word.slice(0, -1);
+  return word;
+}
+
+function tokens(value) {
+  return normalize(value).split(" ").filter(Boolean).map(stem);
+}
+
+// Stop as soon as the words are more than maxDistance apart.
+function editDistance(left, right, maxDistance) {
+  if (Math.abs(left.length - right.length) > maxDistance) return maxDistance + 1;
+  let previous = Array.from({ length: right.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= left.length; i += 1) {
+    const current = [i];
+    for (let j = 1; j <= right.length; j += 1) {
+      current[j] = Math.min(
+        current[j - 1] + 1,
+        previous[j] + 1,
+        previous[j - 1] + (left[i - 1] === right[j - 1] ? 0 : 1)
+      );
+    }
+    if (Math.min(...current) > maxDistance) return maxDistance + 1;
+    previous = current;
+  }
+  return previous[right.length];
+}
+
+const localNames = new Set(items.map((item) => normalize(item.name)));
+const cityItems = cityIndex.entries
+  .filter((entry) => !localNames.has(normalize(entry.name)))
+  .map((entry) => ({
+    name: entry.name,
+    cityUrl: entry.url,
+    letter: entry.name.charAt(0).toUpperCase(),
+    description: "City of Calgary A–Z item listing",
+    summary: "Open the official preparation and disposal instructions",
+    synonyms: [],
+  }));
+
+const searchIndex = [...items, ...cityItems].map((item) => ({
+  item,
+  phrases: [item.name, ...(item.synonyms || [])].map(normalize),
+  words: [
+    ...tokens(item.name).map((word) => ({ word, weight: 16 })),
+    ...(item.synonyms || []).flatMap((synonym) =>
+      tokens(synonym).map((word) => ({ word, weight: 12 }))
+    ),
+    ...tokens(item.description || "").map((word) => ({ word, weight: 5 })),
+  ],
+}));
+
+/** Search the prototype items and a locally saved copy of Calgary's A–Z names. */
 export function searchItems(query) {
-  const q = (query || "").trim().toLowerCase();
-  if (!q) return [];
-  return items.filter(
-    (item) =>
-      item.name.toLowerCase().includes(q) ||
-      q.includes(item.name.toLowerCase()) ||
-      item.synonyms.some((s) => s.includes(q) || q.includes(s))
-  );
+  const phrase = normalize(query);
+  const rawWords = tokens(query);
+  const queryWords = [...new Set(rawWords.filter((word) =>
+    !STOP_WORDS.has(word) || (word === "can" && rawWords.length <= 2)
+  ))];
+  if (!queryWords.length) return [];
+
+  return searchIndex
+    .map(({ item, phrases, words }) => {
+      let score = 0;
+      for (const queryWord of queryWords) {
+        let best = 0;
+        for (const { word, weight } of words) {
+          if (word === queryWord) best = Math.max(best, weight);
+          else if (queryWord.length >= 4 && word.startsWith(queryWord)) {
+            best = Math.max(best, weight - 4);
+          } else if (queryWord.length >= 4 && word.length >= 4) {
+            const allowedDistance = queryWord.length >= 8 ? 2 : 1;
+            const distance = editDistance(queryWord, word, allowedDistance);
+            if (distance <= allowedDistance) best = Math.max(best, weight - 8 - distance);
+          }
+        }
+        if (!best) return null;
+        score += best;
+      }
+
+      if (normalize(item.name) === phrase) score += 100;
+      else if (phrases.includes(phrase)) score += 80;
+      else if (phrases.some((candidate) => candidate.startsWith(phrase))) score += 40;
+      if (!item.cityUrl) score += 60; // Keep the detailed prototype page prominent.
+      return { item, score };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score || a.item.name.localeCompare(b.item.name))
+    .map(({ item }) => item);
 }
 
 export function getAllLocations() {

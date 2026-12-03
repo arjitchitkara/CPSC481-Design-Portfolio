@@ -1,31 +1,108 @@
 // OWNER: Search person · Screens 2–5 and 17 (results + No Matches)
-import { useSearchParams } from "react-router-dom";
-import { PageLayout, SearchBar, HelpPanel, Button, UnderDevelopment, NAV } from "../../components";
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { PageLayout, SearchBar, HelpPanel, Button, Card, IconBadge, NAV } from "../../components";
 import { searchItems } from "../../data";
+import "./home.css";
+
+function ResultCard({ item }) {
+  return (
+    <Card className="search-result">
+      <div className="search-result__content">
+        <IconBadge>{item.letter || item.name.charAt(0)}</IconBadge>
+        <div className="search-result__details">
+          <h2 className="search-result__title">{item.name}</h2>
+          {!item.cityUrl && <p className="search-result__description">{item.description}</p>}
+          <p className="search-result__summary">
+            {item.cityUrl ? "Official City of Calgary disposal instructions" : item.summary}
+          </p>
+          {item.cityUrl ? (
+            <>
+              <Button href={item.cityUrl} aria-label={`View disposal instructions for ${item.name} on Calgary.ca`}>
+                View disposal instructions
+              </Button>
+              <p className="search-result__source">Opens Calgary.ca in a new tab</p>
+            </>
+          ) : (
+            <Button to={`/item/${item.id}`}>View disposal instructions</Button>
+          )}
+        </div>
+      </div>
+    </Card>
+  );
+}
+
+function ResultsList({ results, query }) {
+  const [visibleCount, setVisibleCount] = useState(20);
+  const visibleResults = results.slice(0, visibleCount);
+
+  return (
+    <>
+      <p className="search-results__count" role="status" aria-live="polite">
+        {results.length} {results.length === 1 ? "match" : "matches"} for “{query}”
+        {results.length > visibleCount && ` · Showing first ${visibleCount}`}
+      </p>
+      <div className="search-results__list">
+        {visibleResults.map((item) => <ResultCard key={item.id || item.cityUrl + item.name} item={item} />)}
+      </div>
+      {results.length > visibleCount && (
+        <div className="search-results__more">
+          <Button onClick={() => setVisibleCount((count) => count + 20)}>Show more results</Button>
+        </div>
+      )}
+    </>
+  );
+}
 
 export default function SearchResultsPage() {
+  const navigate = useNavigate();
   const [params] = useSearchParams();
-  const q = params.get("q") || "";
-  const results = searchItems(q); // TODO(Search): render these as result cards
+  const q = (params.get("q") || "").trim();
+  const results = searchItems(q);
+  const hasQuery = q.length > 0;
+
+  useEffect(() => {
+    if (q) {
+      sessionStorage.setItem("waste-guide-last-search", q);
+    } else {
+      const previousQuery = sessionStorage.getItem("waste-guide-last-search");
+      if (previousQuery) navigate(`/search?q=${encodeURIComponent(previousQuery)}`, { replace: true });
+    }
+  }, [navigate, q]);
 
   return (
     <PageLayout
       title="Search results"
-      subtitle={q ? `Showing results for “${q}”` : "Search for an item"}
+      subtitle={hasQuery ? `Showing results for “${q}”` : "Search for an item to see its disposal instructions."}
       links={[NAV.home, NAV.backToSearch, NAV.askAI]}
     >
       <div className="with-sidebar">
         <div className="stack">
-          <SearchBar key={q} initialValue={q} />
-          <UnderDevelopment
-            screen={`Result cards (${results.length} match${results.length === 1 ? "" : "es"} found)`}
-            owner="Search person"
-          />
+          <SearchBar key={q} initialValue={q} placeholder="Search an item, e.g. pizza box" />
+
+          {!hasQuery ? (
+            <Card title="Search for an item">
+              <p>Enter an item name to see its disposal instructions.</p>
+            </Card>
+          ) : results.length > 0 ? (
+            <ResultsList key={q} results={results} query={q} />
+          ) : (
+            <Card title="No Matches">
+              <p className="sr-only" role="status" aria-live="polite">No matches for “{q}”.</p>
+              <p>Try a different item name, take a photo, or ask Waste Guide AI.</p>
+            </Card>
+          )}
         </div>
+
         <HelpPanel
           title="Not the right item?"
           text="Take a photo or describe the item to Waste Guide AI for help identifying it."
-          actions={<Button to="/ai">Go to Waste Guide AI</Button>}
+          actions={
+            <>
+              <Button to="/ai">Go to Waste Guide AI</Button>
+              <Link to="/identify" className="search-help-photo">Identify with a photo</Link>
+            </>
+          }
         />
       </div>
     </PageLayout>

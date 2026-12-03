@@ -13,7 +13,8 @@ export default function HomePage() {
       links={[NAV.home, NAV.howItWorks, NAV.askAI]}
     >
       <div className="home-content">
-        <SearchBar />
+        <SearchBar placeholder="Search an item, e.g. pizza box" />
+        <p className="home-search-hint">Try “pizza box,” “coffee cup,” or “used motor oil.”</p>
         <div className="grid-2 home-actions">
           <Link to="/identify" className="home-action">
             <Card>
