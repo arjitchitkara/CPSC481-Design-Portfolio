@@ -82,7 +82,7 @@ export default function SearchResultsPage() {
     >
       <div className="with-sidebar">
         <div className="stack">
-          <SearchBar key={q} initialValue={q} placeholder="Search an item, e.g. pizza box" />
+          <SearchBar key={`input:${q}`} initialValue={q} placeholder="Search an item, e.g. pizza box" />
           <Link to="/a-z" className="search-directory-link">Browse the full A–Z directory</Link>
 
           {!hasQuery ? (
@@ -90,7 +90,7 @@ export default function SearchResultsPage() {
               <p>Enter an item name to see its disposal instructions.</p>
             </Card>
           ) : results.length > 0 ? (
-            <ResultsList key={q} results={results} query={q} />
+            <ResultsList key={`results:${q}`} results={results} query={q} />
           ) : (
             <Card title="No Matches">
               <p className="sr-only" role="status" aria-live="polite">No matches for “{q}”.</p>

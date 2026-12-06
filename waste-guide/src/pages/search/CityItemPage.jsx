@@ -1,6 +1,8 @@
 import { useParams } from "react-router-dom";
-import { Button, Card, PageLayout, NAV } from "../../components";
+import { Button, Card, CartBadge, PageLayout, NAV } from "../../components";
 import { getCityGuidance, getCityGuidanceDate, getCityItem } from "../../data";
+import CartDiagram from "../item/CartDiagram.jsx";
+import CityPhoto from "./CityPhoto.jsx";
 import NotFoundPage from "../NotFoundPage.jsx";
 import "./home.css";
 
@@ -21,6 +23,9 @@ export default function CityItemPage() {
   const options = guidance?.options || [];
   const preparation = guidance?.preparation || [];
   const needsDropOff = options.some((option) => option.destinations.some((destination) => dropOffDestinations.has(destination)));
+  const carts = [...new Set(options.flatMap(option => option.destinations)
+    .filter(destination => /^(Blue|Green|Black) cart$/.test(destination))
+    .map(destination => destination.split(" ")[0].toLowerCase()))];
   const savedDate = new Date(getCityGuidanceDate()).toLocaleDateString("en-CA", {
     year: "numeric",
     month: "short",
@@ -35,32 +40,18 @@ export default function CityItemPage() {
       links={[NAV.backToSearch, NAV.askAI]}
     >
       <div className="city-detail">
-        <section className="city-detail__summary" aria-label="Disposal action">
-          <h2>Where it goes</h2>
-          <p>{guidance?.summary || "Disposal action needs review"}</p>
-        </section>
-
-        {options.length > 1 || options[0]?.condition ? (
-          <div className="city-detail__options">
-            {options.map((option, index) => (
-              <Card key={`${option.condition}-${index}`} title={option.condition || (options.length > 1 ? `Option ${index + 1}` : "Disposal method")}>
-                <p className="city-detail__destination">{option.destinations.join(" or ")}</p>
-              </Card>
-            ))}
-          </div>
-        ) : options.length === 0 ? (
-          <Card title="Check before disposing">
-            <p>The saved City page did not provide a clear disposal action for this item. Use the original City instructions below.</p>
+        <div className="grid-2">
+          <Card title="Preparation" icon="✓">
+            {preparation.length ? <ul className="city-detail__preparation">{preparation.map(step => <li key={step}>{step}</li>)}</ul> : <p>Check the City instructions for preparation steps.</p>}
+            <CityPhoto item={item} />
           </Card>
-        ) : null}
-
-        {preparation.length > 0 && (
-          <Card title="Preparation and exceptions">
-            <ul className="city-detail__preparation">
-              {preparation.map((step) => <li key={step}>{step}</li>)}
-            </ul>
+          <Card title="Where it goes" icon="▣">
+            {options.length > 1 || options[0]?.condition
+              ? <ul className="city-detail__preparation">{options.map((option,index) => <li key={index}>{option.condition && <strong>{option.condition}: </strong>}{option.destinations.join(" or ")}</li>)}</ul>
+              : <p>{guidance?.summary || "Check the City instructions before disposal."}</p>}
+            {carts.length > 0 && <><div className="city-detail__badges">{carts.map(cart => <CartBadge key={cart} cart={cart} />)}</div><CartDiagram item={{carts}} /></>}
           </Card>
-        )}
+        </div>
 
         {needsDropOff && (
           <Card title="Drop-off details">

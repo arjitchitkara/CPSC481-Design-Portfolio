@@ -21,6 +21,7 @@
 import items from "./items.json";
 import cityIndex from "./city-index.json";
 import cityGuidance from "./city-guidance.json";
+import cityPhotos from "./city-photos.json";
 import locations from "./locations.json";
 
 export function getAllItems() {
@@ -104,6 +105,11 @@ export function getCityGuidance(url) {
 
 export function getCityGuidanceDate() {
   return cityGuidance.fetchedAt;
+}
+
+export function getCityPhoto(item) {
+  const photoIndex = cityPhotos.items[item.name];
+  return photoIndex === undefined ? null : cityPhotos.photos[photoIndex];
 }
 
 const searchIndex = [...items, ...cityItems].map((item) => ({

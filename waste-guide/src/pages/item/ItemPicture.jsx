@@ -1,3 +1,5 @@
+import CityPhoto from "../search/CityPhoto.jsx";
+
 const pictures = {
   "used-motor-oil": {
     file: "used-motor-oil.jpg",
@@ -44,7 +46,7 @@ const pictures = {
 export default function ItemPicture({ item }) {
   const picture = pictures[item.id];
 
-  if (!picture) return null;
+  if (!picture) return <CityPhoto item={item} />;
 
   return (
     <figure style={{ margin: "16px 0 0" }}>
