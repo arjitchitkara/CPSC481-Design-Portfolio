@@ -13,6 +13,22 @@
   font-size: 13px;
 }
 
+.home-browse {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.home-browse a,
+.search-directory-link {
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.search-directory-link {
+  display: inline-block;
+}
+
 .home-actions {
   margin-top: 32px;
 }
@@ -90,6 +106,86 @@
   text-decoration: underline;
 }
 
+.directory-alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 28px;
+}
+
+.directory-alphabet__letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.directory-alphabet__letter:is(:hover, .directory-alphabet__letter--selected) {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.directory-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  color: var(--heading);
+}
+
+.directory-heading h2 {
+  font-size: 26px;
+}
+
+.directory-heading p,
+.directory-note {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.directory-note {
+  margin: 8px 0 16px;
+}
+
+.directory-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.directory-list li a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--heading);
+  text-decoration: none;
+}
+
+.directory-list li a:hover {
+  background: var(--help-bg);
+  text-decoration: underline;
+}
+
+.directory-list__source {
+  flex: none;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .home-action .card {
     transition: none;
@@ -101,6 +197,10 @@
 }
 
 @media (max-width: 720px) {
+  .directory-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .search-result__content {
     gap: 12px;
   }

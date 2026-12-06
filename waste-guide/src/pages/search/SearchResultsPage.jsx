@@ -79,6 +79,7 @@ export default function SearchResultsPage() {
       <div className="with-sidebar">
         <div className="stack">
           <SearchBar key={q} initialValue={q} placeholder="Search an item, e.g. pizza box" />
+          <Link to="/a-z" className="search-directory-link">Browse the full A–Z directory</Link>
 
           {!hasQuery ? (
             <Card title="Search for an item">
@@ -89,7 +90,7 @@ export default function SearchResultsPage() {
           ) : (
             <Card title="No Matches">
               <p className="sr-only" role="status" aria-live="polite">No matches for “{q}”.</p>
-              <p>Try a different item name, take a photo, or ask Waste Guide AI.</p>
+              <p>Try a different item name, browse the A–Z directory, take a photo, or ask Waste Guide AI.</p>
             </Card>
           )}
         </div>

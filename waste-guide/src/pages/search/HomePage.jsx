@@ -15,6 +15,7 @@ export default function HomePage() {
       <div className="home-content">
         <SearchBar placeholder="Search an item, e.g. pizza box" />
         <p className="home-search-hint">Try “pizza box,” “coffee cup,” or “used motor oil.”</p>
+        <p className="home-browse"><Link to="/a-z">Browse the full A–Z directory</Link></p>
         <div className="grid-2 home-actions">
           <Link to="/identify" className="home-action">
             <Card>

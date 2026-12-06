@@ -102,6 +102,46 @@ const searchIndex = [...items, ...cityItems].map((item) => ({
   ],
 }));
 
+const directoryItems = [...items, ...cityItems].sort((a, b) =>
+  a.name.localeCompare(b.name, undefined, { sensitivity: "base", numeric: true })
+);
+
+/** Every locally known item, including the saved City of Calgary A–Z listing. */
+export function getDirectoryItems() {
+  return directoryItems;
+}
+
+/** Short, ranked choices for the search box. Free-text search remains available. */
+export function suggestItems(query, limit = 6) {
+  const phrase = normalize(query);
+  if (phrase.length < 2) return [];
+
+  const directMatches = searchIndex
+    .map(({ item, phrases }) => {
+      const name = normalize(item.name);
+      let score = 0;
+      if (name === phrase) score = 120;
+      else if (phrases.includes(phrase)) score = 110;
+      else if (name.startsWith(phrase)) score = 90;
+      else if (phrases.some((candidate) => candidate.startsWith(phrase))) score = 80;
+      else if (phrases.some((candidate) => candidate.split(" ").some((word) => word.startsWith(phrase)))) score = 60;
+      if (!score) return null;
+      return { item, score: score + (item.cityUrl ? 0 : 10) };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score || a.item.name.localeCompare(b.item.name))
+    .map(({ item }) => item);
+
+  const suggestions = directMatches.slice(0, limit);
+  if (suggestions.length < limit && phrase.length >= 4) {
+    for (const item of searchItems(query)) {
+      if (!suggestions.includes(item)) suggestions.push(item);
+      if (suggestions.length === limit) break;
+    }
+  }
+  return suggestions;
+}
+
 /** Search the prototype items and a locally saved copy of Calgary's A–Z names. */
 export function searchItems(query) {
   const phrase = normalize(query);
