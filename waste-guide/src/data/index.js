@@ -20,6 +20,7 @@
 */
 import items from "./items.json";
 import cityIndex from "./city-index.json";
+import cityGuidance from "./city-guidance.json";
 import locations from "./locations.json";
 
 export function getAllItems() {
@@ -81,14 +82,29 @@ function editDistance(left, right, maxDistance) {
 const localNames = new Set(items.map((item) => normalize(item.name)));
 const cityItems = cityIndex.entries
   .filter((entry) => !localNames.has(normalize(entry.name)))
-  .map((entry) => ({
+  .map((entry, index) => ({
+    cityId: String(index),
     name: entry.name,
     cityUrl: entry.url,
     letter: entry.name.charAt(0).toUpperCase(),
     description: "City of Calgary A–Z item listing",
-    summary: "Open the official preparation and disposal instructions",
+    summary: cityGuidance.pages[entry.url]?.summary || "Disposal action needs review",
     synonyms: [],
   }));
+
+const cityItemsById = new Map(cityItems.map((item) => [item.cityId, item]));
+
+export function getCityItem(id) {
+  return cityItemsById.get(id) || null;
+}
+
+export function getCityGuidance(url) {
+  return cityGuidance.pages[url] || null;
+}
+
+export function getCityGuidanceDate() {
+  return cityGuidance.fetchedAt;
+}
 
 const searchIndex = [...items, ...cityItems].map((item) => ({
   item,

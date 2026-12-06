@@ -58,6 +58,11 @@
   gap: var(--gap);
 }
 
+.search-results__section {
+  color: var(--heading);
+  font-size: 18px;
+}
+
 .search-results__more {
   margin-top: 16px;
 }
@@ -90,6 +95,10 @@
   color: var(--text-muted);
   font-size: 14px;
   margin-bottom: 12px;
+}
+
+.search-result__summary strong {
+  color: var(--heading);
 }
 
 .search-result__source {
@@ -186,6 +195,61 @@
   font-size: 12px;
 }
 
+.city-detail {
+  display: grid;
+  gap: 16px;
+  max-width: 900px;
+}
+
+.city-detail__summary {
+  padding: 22px;
+  border-left: 5px solid var(--blue);
+  background: var(--help-bg);
+}
+
+.city-detail__summary h2 {
+  margin-bottom: 8px;
+  color: var(--heading);
+  font-size: 20px;
+}
+
+.city-detail__summary p,
+.city-detail__destination {
+  color: var(--heading);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.city-detail__options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.city-detail__options .card:only-child {
+  grid-column: 1 / -1;
+}
+
+.city-detail__preparation {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.city-detail__preparation li + li {
+  margin-top: 8px;
+}
+
+.city-detail__source {
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.city-detail__source p {
+  margin-bottom: 12px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .home-action .card {
     transition: none;
@@ -197,6 +261,10 @@
 }
 
 @media (max-width: 720px) {
+  .city-detail__options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .directory-list {
     grid-template-columns: minmax(0, 1fr);
   }

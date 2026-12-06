@@ -4,6 +4,7 @@
   Route                     Page                    Owner
   /                         HomePage                Search
   /search?q=coffee+cup      SearchResultsPage       Search
+  /city-item/:id            CityItemPage             Search
   /a-z                      AZDirectoryPage         Search
   /item/:id                 ItemPage                Item pages
   /locations?item=dresser   DropOffLocationsPage    Drop-off
@@ -19,6 +20,7 @@ import ScrollToTop from "./ScrollToTop.jsx";
 
 import HomePage from "./pages/search/HomePage.jsx";
 import SearchResultsPage from "./pages/search/SearchResultsPage.jsx";
+import CityItemPage from "./pages/search/CityItemPage.jsx";
 import AZDirectoryPage from "./pages/search/AZDirectoryPage.jsx";
 import ItemPage from "./pages/item/ItemPage.jsx";
 import DropOffLocationsPage from "./pages/dropoff/DropOffLocationsPage.jsx";
@@ -38,6 +40,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/search" element={<SearchResultsPage />} />
+        <Route path="/city-item/:id" element={<CityItemPage />} />
         <Route path="/a-z" element={<AZDirectoryPage />} />
         <Route path="/item/:id" element={<ItemPage />} />
         <Route path="/locations" element={<DropOffLocationsPage />} />

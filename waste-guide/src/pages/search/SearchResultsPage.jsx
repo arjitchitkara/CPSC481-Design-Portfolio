@@ -11,17 +11,18 @@ function ResultCard({ item }) {
       <div className="search-result__content">
         <IconBadge>{item.letter || item.name.charAt(0)}</IconBadge>
         <div className="search-result__details">
-          <h2 className="search-result__title">{item.name}</h2>
+          <h3 className="search-result__title">{item.name}</h3>
           {!item.cityUrl && <p className="search-result__description">{item.description}</p>}
           <p className="search-result__summary">
-            {item.cityUrl ? "Official City of Calgary disposal instructions" : item.summary}
+            {item.cityUrl && <strong>Where it goes: </strong>}
+            {item.summary}
           </p>
           {item.cityUrl ? (
             <>
-              <Button href={item.cityUrl} aria-label={`View disposal instructions for ${item.name} on Calgary.ca`}>
+              <Button to={`/city-item/${item.cityId}`} aria-label={`View disposal instructions for ${item.name}`}>
                 View disposal instructions
               </Button>
-              <p className="search-result__source">Opens Calgary.ca in a new tab</p>
+              <p className="search-result__source">Based on City of Calgary guidance</p>
             </>
           ) : (
             <Button to={`/item/${item.id}`}>View disposal instructions</Button>
@@ -43,7 +44,10 @@ function ResultsList({ results, query }) {
         {results.length > visibleCount && ` · Showing first ${visibleCount}`}
       </p>
       <div className="search-results__list">
-        {visibleResults.map((item) => <ResultCard key={item.id || item.cityUrl + item.name} item={item} />)}
+        <h2 className="search-results__section">Best match</h2>
+        <ResultCard key={visibleResults[0].id || visibleResults[0].cityUrl + visibleResults[0].name} item={visibleResults[0]} />
+        {visibleResults.length > 1 && <h2 className="search-results__section">Other matches</h2>}
+        {visibleResults.slice(1).map((item) => <ResultCard key={item.id || item.cityUrl + item.name} item={item} />)}
       </div>
       {results.length > visibleCount && (
         <div className="search-results__more">

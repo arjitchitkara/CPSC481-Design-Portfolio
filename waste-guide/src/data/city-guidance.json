@@ -1,0 +1,5404 @@
+{
+  "sourceIndex": "https://www.calgary.ca/waste/what-goes-where/a-to-z-listing.html",
+  "fetchedAt": "2026-12-06T02:42:27+00:00",
+  "pages": {
+    "https://www.calgary.ca/waste/what-goes-where/Sodastream.html": {
+      "title": "How to dispose of Sodastream CO2 canisters",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/aerosol-air-freshener.html": {
+      "title": "How to safely dispose of air freshener aerosols",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or cut open aerosol containers.",
+        "Use up all the contents and spray the aerosol until nothing comes out before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/aerosol-food-body.html": {
+      "title": "How to safely dispose of food and body aerosols",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or cut open aerosol containers.",
+        "Use up all the contents and spray the aerosol until nothing comes out before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/air-freshener-refills-cartridges.html": {
+      "title": "How to dispose of air freshener products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/air-purifiers-and-fans.html": {
+      "title": "How to safely dispose of air purifiers and fans",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage the equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/ammunition-and-explosives.html": {
+      "title": "How to safely dispose of ammunition and explosives",
+      "summary": "Disposal action needs review",
+      "options": [],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/animal-and-pet-bedding.html": {
+      "title": "How to compost animal and pet bedding",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/animals.html": {
+      "title": "How to dispose of animals",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "Large animal and cattle carcasses",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/appliances-fridges-freezers.html": {
+      "title": "How to dispose of refrigerators, freezers and water coolers",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/appliances-stoves.html": {
+      "title": "How to dispose of stoves, washers, dishwashers and other large appliances",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/appliances-vacuum-cleaners.html": {
+      "title": "How to extend the life of vacuum cleaners and cleaning appliances",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove any vacuum dust from the cleaner before bringing it to a drop-off location."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/aromatherapy-bottles.html": {
+      "title": "How to recycle aromatherapy bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/artificial-christmas-trees.html": {
+      "title": "How to extend the life of artificial Christmas trees",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/asbestos.html": {
+      "title": "How to safely dispose of asbestos",
+      "summary": "Disposal options: Special drop-off or City landfill",
+      "options": [
+        {
+          "condition": "Private disposal",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "City landfill disposal",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": [
+        "Must be double-bagged with polyethylene sheets (6-mil)",
+        "Material must be wetted prior to being bagged."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/asphalt-shingles.html": {
+      "title": "How to dispose of asphalt shingles",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "Large quantities of asphalt shingles",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/asphalt.html": {
+      "title": "How to dispose of asphalt",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of asphalt",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/assorted-plastics.html": {
+      "title": "How to reuse assorted plastic products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/automotive-accessories.html": {
+      "title": "How to dispose of automotive accessories",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/bakery-boxes.html": {
+      "title": "How to recycle bakery boxes",
+      "summary": "Disposal options: Blue cart or Community recycling depot or Green cart",
+      "options": [
+        {
+          "condition": "Clean boxes and bags",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "Food-dirty boxes and bags",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover crumbs and food into the compost."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/balloons.html": {
+      "title": "How to dispose of balloons",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/barbeque-grill.html": {
+      "title": "How to dispose of barbecue grills",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove any propane tanks and take to a household hazard waste drop-off or Eco Centre for safe disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/batteries-automotive.html": {
+      "title": "How to safely dispose of automotive batteries",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/batteries-household.html": {
+      "title": "How to recycle non-rechargeable and rechargeable batteries",
+      "summary": "Disposal options: Special drop-off or Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Individual household batteries",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Participating retailer locations for battery drop-off",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "Devices with built-in batteries and household batteries (including damaged batteries)",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Keep in original packaging or;",
+        "Tape over the ends (positive and negative terminals) of each individual battery or;"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/bicycle-tires.html": {
+      "title": "How to dispose of bicycle tires",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put bike tires and bike parts in your blue cart."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/bicycles.html": {
+      "title": "How to extend the life of bicycles",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable bicycles",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/binders-sheet-protectors.html": {
+      "title": "How to extend the life of binders and sheet protectors",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/bio-medical-waste.html": {
+      "title": "How to safely dispose of biomedical waste",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/biodegradable-products.html": {
+      "title": "How to dispose of biodegradable products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/blister-packaging.html": {
+      "title": "How to recycle blister packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/blood-glucose-test-strips.html": {
+      "title": "How to dispose of blood glucose test strips",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Double bag used test strips and securely tie closed for the safety of your collector."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/bread-tags-twist-ties.html": {
+      "title": "How to extend the life of disposable bread tags and twist ties",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Unusable clips and ties",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove from bags and packaging to recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/brick-and-masonry-block.html": {
+      "title": "How to dispose of brick and masonry block",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of brick and masonry blocks",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/brushes-all-types.html": {
+      "title": "How to dispose of brushes - all types",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/butter-lard-shortening.html": {
+      "title": "How to compost butter and lard",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Solidify the butter and lard to make it easier to put in your kitchen pail."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/butter-wrapper.html": {
+      "title": "How to recycle butter and dairy wrappers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Wipe off wrappers with a napkin or paper towel to remove all food residue."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cabinets-drawers.html": {
+      "title": "How to extend the life of cabinets and drawers",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized cabinets and drawers",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/calculators.html": {
+      "title": "How to safely dispose of calculators",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/camera-recording-devices.html": {
+      "title": "How to extend the life of cameras and recording devices",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clear all personal information from electronics prior to dropping off (e.g. remove camera memory cards etc.)"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/camping-human-waste.html": {
+      "title": "How to dispose of camping waste bags",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/can-holders.html": {
+      "title": "How to recycle can holders",
+      "summary": "Disposal options: Special drop-off or Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Plastic can holders",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Paper and plastic can holders",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/caps-and-lids.html": {
+      "title": "How to recycle caps and lids",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Recycle metal lids separately from glass/plastic containers.",
+        "Plastic lids can stay on empty plastic containers and bottles."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/car-seats.html": {
+      "title": "How to dispose of car seats",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Participating retailers",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/carbon-monoxide-detectors.html": {
+      "title": "How to dispose of carbon monoxide detectors",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cardboard-boxes.html": {
+      "title": "How to recycle cardboard boxes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove as much tape and labels as possible from the box and put the tape in the garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cardboard-pizza-boxes.html": {
+      "title": "How to recycle cardboard pizza boxes and liners",
+      "summary": "Disposal options: Blue cart or Community recycling depot or Green cart",
+      "options": [
+        {
+          "condition": "Some grease or clean",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "A lot of grease, sauce and food chunks",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cardboard-tissue-boxes.html": {
+      "title": "How to recycle tissue boxes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove the plastic window from the box and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cardboard-toilet-paper-rolls-and-paper-towel-rolls.html": {
+      "title": "How to recycle toilet paper rolls and paper towel rolls",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/carpets.html": {
+      "title": "How to dispose of carpets",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of carpets",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cars.html": {
+      "title": "How to extend the life of cars",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cds-and-dvds.html": {
+      "title": "How to extend the life of movies and music - physical media",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cell-phones.html": {
+      "title": "How to extend the life of cell phones",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Delete all personal information from your cell phone before recycling it."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cellophane.html": {
+      "title": "How to recycle cellophane and clear plastic packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover crumbs and food into the compost."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chalk.html": {
+      "title": "How to compost chalk",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chapstick.html": {
+      "title": "How to recycle chapstick tubes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove leftover chapstick and lip balm before recycling the containers.",
+        "Lids and caps can stay on the container."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/charcoal-coal-products.html": {
+      "title": "How to dispose of charcoal and coal products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cheesecloth.html": {
+      "title": "How to dispose of cheesecloth",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-automotive.html": {
+      "title": "How to safely dispose of automotive chemicals",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-bear-spray.html": {
+      "title": "How to safely dispose of bear spray and pepper spray",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or crush bear spray canisters."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-cleaning.html": {
+      "title": "How to safely dispose of cleaning chemicals",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-gardening.html": {
+      "title": "How to safely dispose of yard and garden chemicals",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-health-care.html": {
+      "title": "How to safely dispose of health care chemicals",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-hobby-arts-and-crafts.html": {
+      "title": "How to safely dispose of hobby and arts and crafts chemicals",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chemicals-paint-and-paint-cans.html": {
+      "title": "How to safely dispose of paint and paint cans",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/chewing-gum.html": {
+      "title": "How to dispose of chewing gum",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/christmas-decorations.html": {
+      "title": "How to dispose of Christmas decorations",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting the pieces into a puncture-resistant, non-breakable container (e.g. plastic tub or pail with lid.); or"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/christmas-lights.html": {
+      "title": "How to extend the life of Christmas lights",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable Christmas lights",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cigarette-butts-ashes.html": {
+      "title": "How to dispose of cigarette butts",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not put cigarette butts in the green cart as they are not compostable."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cigarette-pack.html": {
+      "title": "How to recycle cigarette packages",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove any cellophane wrap and foil liners and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/clean-fill.html": {
+      "title": "How to dispose of clean fill (dirt, clay or gravel)",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clean fill cannot contain any debris or any of the following materials:",
+        "Sod and grass",
+        "Wood, branches and twigs"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cleaning-wipes.html": {
+      "title": "How to dispose of cleaning wipes",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/clothing-and-shoes.html": {
+      "title": "How to extend the life of clothing, shoes and textiles",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable clothing, textiles and shoes",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/co2-cartridges.html": {
+      "title": "How to safely dispose of CO2 cartridges",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or crush these cartridges."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/coat-hangers-plastic-metal-cloth.html": {
+      "title": "How to dispose of clothes and coat hangers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/coconut-planter-liner.html": {
+      "title": "How to compost coconut planter liners",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/coffee-bag-pouch.html": {
+      "title": "How to recycle coffee bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Shake leftover coffee beans and grounds into the compost."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/coffee-canister.html": {
+      "title": "How to recycle paper coffee containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/coffee-creamer-single-use.html": {
+      "title": "How to recycle single-use coffee creamers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Separate seal from container and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compostable-bags.html": {
+      "title": "How to compost compostable bags",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Tie your compostable bag to keep food from spilling by knotting at top or using natural fibre string to tie closed."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compostable-biodegradable-foam-packaging.html": {
+      "title": "How to dispose of biodegradable and compostable foam packaging",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Bag up pieces into a bag and securely tie closed to keep material from blowing away during pickup and disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compostable-coffee-pods-and-capsules.html": {
+      "title": "How to dispose of compostable coffee pods and capsules",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compostable-cutlery.html": {
+      "title": "How to dispose of plastic compostable cutlery",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compostable-paper-takeout-containers.html": {
+      "title": "How to compost takeout containers - paper and compostable paper",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/compressed-air-dusters.html": {
+      "title": "How to safely dispose of compressed air dusters",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or cut open aerosol containers.",
+        "Use up all the contents and spray the duster until nothing comes out before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/computers-and-computer-accessories.html": {
+      "title": "How to extend the life of computers and computer accessories",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clear all personal information before dropping off (e.g. wipe hard drives, clear SIM cards, etc.)"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/concrete.html": {
+      "title": "How to dispose of concrete",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "Large quantities of concrete",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/condiment-cup.html": {
+      "title": "How to recycle condiment cups",
+      "summary": "Disposal options: Green cart or Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Paper condiment cups",
+          "destinations": [
+            "Green cart"
+          ]
+        },
+        {
+          "condition": "Plastic condiment cups",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/contact-blister-packs.html": {
+      "title": "How to recycle contact lens blister packs",
+      "summary": "Disposal options: Blue cart or Community recycling depot or Special drop-off",
+      "options": [
+        {
+          "condition": "Blue cart",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "Participating vision centres",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/contact-lenses-and-cases.html": {
+      "title": "How to dispose of contact lenses and cases",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Participating vision centres",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cooking-oil-or-grease.html": {
+      "title": "How to compost cooking oils, fats and grease",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "TIP: Never flush fats, oils or grease down your toilet, sink or drain. They can damage your home's pipes as well as the environment."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/corks.html": {
+      "title": "How to dispose of corks",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/cosmetic-squeeze-tube.html": {
+      "title": "How to recycle cosmetics squeeze tubes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Squeeze out as much of the contents as possible before recycling. You do not need to cut open or rinse the tube."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/countertop.html": {
+      "title": "How to dispose of kitchen and bathroom countertops",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized countertops",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/covid-19-home-test-kit.html": {
+      "title": "How to dispose of COVID-19 home test kits",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Paper, cardboard and plastic wrapping in the kit",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/covid-19-waste.html": {
+      "title": "How to safely dispose of COVID-19 infected waste",
+      "summary": "Disposal options: Blue cart or Community recycling depot or Green cart",
+      "options": [
+        {
+          "condition": "Paper, cardboard, plastics and other recyclables",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "Food scraps and yard waste",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/dental-floss-containers.html": {
+      "title": "How to recycle dental floss containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/dental-floss.html": {
+      "title": "How to dispose of dental floss and picks",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/deodorant.html": {
+      "title": "How to recycle deodorant containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Use up all the deodorant before recycling the container.",
+        "Leave caps and lids on the container."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/diapers.html": {
+      "title": "How to dispose of diapers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Never flush diapers down your toilet as they can harm your drainage pipes and the environment."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/digital-medical-equipment.html": {
+      "title": "How to safely dispose of digital medical equipment",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "City Eco Centre recycling",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage the equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/diseased-trees-and-shrubs.html": {
+      "title": "How to dispose of diseased trees and shrubs",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "Large quantities of diseased trees and scrubs",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/dishcloths-swedish.html": {
+      "title": "How to dispose of Swedish dishcloths",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Textile recycling",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/display-audio-visual-electronics.html": {
+      "title": "How to extend the life of display, audio and visual electronics",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage the equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/disposable-clothes-hangers.html": {
+      "title": "How to recycle disposable clothes hangers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/doors-windows.html": {
+      "title": "How to extend the life of doors and windows",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Usable doors and windows",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Unusable doors and windows",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/drink-containers.html": {
+      "title": "How to recycle drink containers",
+      "summary": "Disposal options: Special drop-off or Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Return for a refund",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Recycle at home",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Lids and caps can stay on the containers."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/dryer-lint.html": {
+      "title": "How to dispose of dryer lint and dryer sheets",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/drywall-cement-grout.html": {
+      "title": "How to dispose of drywall, cement and grout",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of drywall",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/durable-cloth-bags.html": {
+      "title": "How to recycle durable cloth bags",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Textile recycling",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Even if the material is ripped or damaged, make sure that bags are clean before bringing in for reuse or recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/dust-and-powders.html": {
+      "title": "How to safely dispose of dust and powders",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/e-cigarettes-vape-pens-cartridges.html": {
+      "title": "How to dispose of e-cigarettes, vape pens and cartridges",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/e-mobility-batteries.html": {
+      "title": "How to dispose of e-mobility batteries",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/egg-cartons.html": {
+      "title": "How to recycle egg cartons",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/election-signs.html": {
+      "title": "How to dispose of election signs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electric-motors.html": {
+      "title": "How to dispose of electric motors and pumps",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre recycling",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electric-vehicle-batteries.html": {
+      "title": "How to dispose of electric vehicle batteries",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electrical-cords.html": {
+      "title": "How to safely dispose of electrical cords",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "Large quantities of electrical cords",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electronic-toys.html": {
+      "title": "How to extend the life of electronic toys and games",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electronic-weight-scales.html": {
+      "title": "How to safely dispose of electronic weight scales",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electronics-gaming-consoles-and-devices.html": {
+      "title": "How to extend the life of gaming consoles and devices",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/electronics-home-phones.html": {
+      "title": "How to extend the life of home phones",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/eyeglasses.html": {
+      "title": "How to extend the life of eyeglasses",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/face-masks.html": {
+      "title": "How to dispose of face masks",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fast-food-bucket.html": {
+      "title": "How to recycle paper fast food buckets",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put all food scraps into the green cart for composting.",
+        "Some grease on cardboard is ok."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fast-food-takeout-paper-trays-boxes.html": {
+      "title": "How to compost food-dirty paper plates, trays and boxes",
+      "summary": "Disposal options: Green cart or Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "A lot of grease, sauce and food chunks",
+          "destinations": [
+            "Green cart"
+          ]
+        },
+        {
+          "condition": "Mostly clean paper",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "If you have a paper container labelled as \"compostable\", see Compostable Paper Takeout Containers ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fast-food-wrapper-foil-paper.html": {
+      "title": "How to recycle fast food wrappers (paper and foil)",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Wipe off wrappers with a napkin or paper towel to remove all food residue."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fibreglass-insulation.html": {
+      "title": "How to dispose of fibreglass insulation",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of insulation",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fingernail-clippings.html": {
+      "title": "How to compost fingernail clippings",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fire-extinguishers.html": {
+      "title": "How to safely dispose of fire extinguishers",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or crush fire extinguishers."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fireplace-ashes.html": {
+      "title": "How to compost fireplace ashes",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fireplace.html": {
+      "title": "How to extend the life of fireplaces",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Usable fireplaces",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Unusable fireplaces",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fireworks.html": {
+      "title": "How to safely dispose of fireworks and flares",
+      "summary": "Disposal action needs review",
+      "options": [],
+      "preparation": [
+        "For your safety, o​​nly trained and certified professionals with a fireworks permit are allowed to ignite or fire fireworks within The City of Calgary."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/floppy-discs.html": {
+      "title": "How to dispose of floppy discs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/floral-foam.html": {
+      "title": "How to dispose of floral foam",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/flour-sugar-bag.html": {
+      "title": "How to recycle flour and sugar bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Shake out any leftover flour/sugar into your green cart first."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/flour-sugar-baking-goods.html": {
+      "title": "How to compost flour, sugar and baking ingredients",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/flower-bouquets.html": {
+      "title": "How to compost flowers",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/food-seal.html": {
+      "title": "How to recycle peel-off lids and food seals",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Rinse off seals or wipe clean with a used napkin to remove all food residue."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/food-squeeze-pouch.html": {
+      "title": "How to recycle food tubes and squeeze pouches",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Squeeze out any leftover food into the compost first.",
+        "Lids and caps can stay on the pouch/tube."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/food.html": {
+      "title": "How to compost food",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/frozen-juice-cans.html": {
+      "title": "How to recycle frozen juice cans",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/fruits-and-vegetables.html": {
+      "title": "How to compost fruits and vegetables",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/furnace-filters.html": {
+      "title": "How to dispose of household filters",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Put filters inside of a tied bag for dust control.",
+        "Put used household filters into your black cart as garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/garden-soil-dirt.html": {
+      "title": "How to compost garden soil and potting soil",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Put empty garden soil bags into the blue cart for recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/garment-care-appliances.html": {
+      "title": "How to extend the life of garment care appliances",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/gasoline-or-diesel-fuel.html": {
+      "title": "How to safely dispose of gasoline and diesel fuel",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Fuels packaged in a container",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "Fuel liquids (with or without container)",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/gift-wrap.html": {
+      "title": "How to recycle gift wrap",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Recycle gift wrap",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove bows and ribbons to reuse again or put in garbage.",
+        "Glitter on the gift wrap is ok for recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-face-cream-container.html": {
+      "title": "How to recycle glass face cream jars",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Separate the lid from the jar and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-jars.html": {
+      "title": "How to recycle glass food jars and bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-porcelain-ceramic-decor-houseware.html": {
+      "title": "How to extend the life of glass, ceramic and porcelain décor and housewares",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting into a puncture-resistant, non-breakable container (e.g. plastic tub or pail with lid.); or"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-tempered.html": {
+      "title": "How to dispose of tempered glass",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting the pieces into a puncture-resistant, non-breakable container (e.g. plastic tub or pail with lid); or"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-window-panes.html": {
+      "title": "How to dispose of window panes",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting the pieces into a sealed cardboard box; or",
+        "Wrapping in two layers of paper and place in a securely tied bag."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glass-windshield.html": {
+      "title": "How to dispose of windshield glass",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting the pieces into a puncture-resistant, non-breakable container (e.g. plastic tub or pail with lid); or"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glow-sticks.html": {
+      "title": "How to dispose of glow sticks",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/glue-bottles-tape-dispensers.html": {
+      "title": "How to recycle glue bottles and tape dispensers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Use up all glue and tape before recycling the packaging.",
+        "Leave lids and caps on the containers."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/granola-wrapper.html": {
+      "title": "How to recycle snack and treat wrappers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover crumbs and food into the compost",
+        "Bundling wrappers is not required"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/green-lid-compost-bin.html": {
+      "title": "How to compost Green Lid compost bins",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/gutter-downspout-aluminum.html": {
+      "title": "How to dispose of aluminum siding and gutters",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "Large sizes or quantities of aluminum siding and gutters",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/gutter-downspout-vinyl.html": {
+      "title": "How to dispose of vinyl siding and gutters",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized vinyl siding and gutters",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/hair-dye-bottle.html": {
+      "title": "How to dispose of hair dye bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Pour any extra hair dye liquid down the drain first and rinse out container."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/hard-hat.html": {
+      "title": "How to dispose of hard hats",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/hardwood-laminate-flooring.html": {
+      "title": "How to dispose of hardwood and laminate flooring",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized hardwood and laminate flooring",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/heat-cold-pack.html": {
+      "title": "How to dispose of hot and cold packs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not drain gel/liquids down the drain. Double-bag and tie closed before disposing in garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/heating-appliances.html": {
+      "title": "How to extend the life of heating appliances",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/helium-tanks.html": {
+      "title": "How to safely dispose of helium tanks",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or crush helium tanks."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/helmet.html": {
+      "title": "How to dispose of helmets",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/home-gym-equipment.html": {
+      "title": "How to extend the life of home gym equipment",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable home gym equipment",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/hot-tubs-spas-pools-and-saunas.html": {
+      "title": "How to dispose of hot tubs, spas, pools and saunas",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You are responsible for all unloading of materials at City Eco Centres – staff and equipment are not available to assist."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/household-packaging-boxes.html": {
+      "title": "How to recycle household packaging boxes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove any plastic windows and liners from the box and recycle separately.",
+        "Flatten boxes to make more room in your recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/household-plastic-bags-and-wrappers.html": {
+      "title": "How to recycle household plastic bags and wrappers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove stickers and labels off the bags where possible. If some of the sticker is left behind, that’s ok."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/human-hair.html": {
+      "title": "How to compost hair",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Never flush hair down the toilet, sink or drain as it may cause damage to the pipes in your home."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/ice-cream-carton.html": {
+      "title": "How to recycle ice cream cartons",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Rinse out the carton before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/incontinence-pads.html": {
+      "title": "How to dispose of incontinence pads, liners and underpads",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Bag soiled items in a garbage bag before disposing."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/jigsaw-puzzles.html": {
+      "title": "How to extend the life of jigsaw puzzle pieces",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Unusable jigsaw puzzles",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/keys.html": {
+      "title": "How to dispose of keys",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/landscape-and-gardening-fabric.html": {
+      "title": "How to dispose of landscape and gardening fabric",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/large-household-items.html": {
+      "title": "How to dispose of large household items",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable large household items",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/lawnmower-trimmers.html": {
+      "title": "How to extend the life of lawnmowers and trimmers",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "Gas-powered lawn tools",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/led-light-bulbs.html": {
+      "title": "How to dispose of LED light bulbs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/light-ballasts.html": {
+      "title": "How to dispose of light ballasts",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/light-bulbs-compact-fluorescent.html": {
+      "title": "How to safely dispose of compact fluorescent light bulbs",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Wrap each CFL bulb in paper, place in a bag and tie it closed for drop off."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/light-bulbs-fluorescent-tubes.html": {
+      "title": "How to safely dispose of fluorescent light tubes",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/light-bulbs-incandescent.html": {
+      "title": "How to dispose of incandescent light bulbs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/light-fixtures.html": {
+      "title": "How to dispose of lighting fixtures",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Larger sizes or quantities of light fixtures",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Putting the pieces into a puncture-resistant, non-breakable container (e.g. plastic tub or pail with lid.); or"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/lighter.html": {
+      "title": "How to dispose of a lighter",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/lint-roller-sheet.html": {
+      "title": "How to dispose of lint rollers and sheets",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Handles and covers",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/lotion-creams-and-ointments.html": {
+      "title": "How to dispose of lotion, creams and ointments",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/lottery-scratch-ticket.html": {
+      "title": "How to recycle lottery tickets",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/magnets.html": {
+      "title": "How to extend the life of magnets",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/mail-stationery-office-paper.html": {
+      "title": "How to recycle mail, stationery and office paper",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "It’s ok to leave staples on sheets and magazines.",
+        "Remove any plastic wrapping and shrink wrap and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/makeup-cosmetics.html": {
+      "title": "How to recycle makeup and cosmetics containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/matches.html": {
+      "title": "How to dispose of matches",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/mattress-protectors-toppers.html": {
+      "title": "How to dispose of mattress protectors and toppers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Make sure the material isn't packed too tightly inside the cart.",
+        "Make sure the lid can close.​​​"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/mattresses.html": {
+      "title": "How to extend the life of mattresses",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Old and unusable mattresses",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Ask your mattress retailer if they offer a recycling program when buying a new mattress."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/meal-delivery-packaging.html": {
+      "title": "How to recycle meal kit delivery service packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Blue cart recycling",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/meat-shellfish-and-bones.html": {
+      "title": "How to compost meat, shellfish and bones",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/mercury-thermometers.html": {
+      "title": "How to safely dispose of mercury thermometers and thermostats",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clearly label the container \"thermometer” or “mercury\".",
+        "Call 911 if a thermometer, thermostat or wall-mounted blood pressure cuff is broken and mercury is released."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/metal-aluminum-foil-plates-and-containers.html": {
+      "title": "How to recycle aluminum foil, plates and containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "If foil is covered in lots of oil, grease, meat juices etc. and cannot be cleaned, put in your black cart as garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/metal-food-and-beverage-cans.html": {
+      "title": "How to recycle metal food and tin cans",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Cans with a plastic lid: remove the lid and recycle both items separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/metal-scrap-metal-and-unusable-metal-items.html": {
+      "title": "How to dispose of scrap metal and unusable metal items",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Private metal recycling",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centres",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/microwave-frozen-dinner-tray.html": {
+      "title": "How to recycle microwave dinner trays",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put food scraps into the green cart for composting."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/microwave-popcorn-bag.html": {
+      "title": "How to dispose of microwave popcorn bag",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Empty out leftover popcorn and kernels into your green cart for composting."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/milk-juice-pop-drinks.html": {
+      "title": "How to compost milk and beverages",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/motor-oil.html": {
+      "title": "How to safely dispose of motor oil and oil filters",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can bring up to 20 litres of household hazardous waste per visit.",
+        "Close it tightly and clearly label what's inside ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/multi-material-packaging.html": {
+      "title": "How to recycle multi-material packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/nail-polish-and-nail-polish-remover.html": {
+      "title": "How to safely dispose of nail polish and nail polish remover",
+      "summary": "Disposal options: Household hazardous waste drop-off or Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Bottles still containing product",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "Empty bottles",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Never flush chemicals down your toilet, sink or drain as they harm the environment and may damage the pipes in your home."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/needles-and-syringes.html": {
+      "title": "How to safely dispose of needles and syringes",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Pharmacy disposal",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": [
+        "If you find a needle outside, please see our Discarded Needle disposal information​ ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/noxious-weeds.html": {
+      "title": "How to dispose noxious and invasive weeds",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of noxious and invasive weeds",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/oil-drums-empty.html": {
+      "title": "How to safely dispose of empty oil drums",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/oily-rags-and-spill-clean-up-material.html": {
+      "title": "How to safely dispose of oily rags and spill clean-up material",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Ensure all liquids are fully soaked up with rags or an absorbent material."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/oxygen-tanks.html": {
+      "title": "How to safely dispose of medical oxygen tanks",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paint-brushes.html": {
+      "title": "How to dispose of paint brushes",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-bakeware-liners.html": {
+      "title": "How to compost paper bakeware and liners",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-books.html": {
+      "title": "How to extend the life of books",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Old and unusable books",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove cardboard hard covers and spines and recycle them as separate items from the pages.",
+        "Put coverless pages and loose pages into the recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-business-gift-cards.html": {
+      "title": "How to recycle business cards",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-butchers.html": {
+      "title": "How to recycle coated and wax papers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Make sure all food scraps are removed. Use a napkin to wipe off any food residue."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-coil-bound-or-spiral-ring-books.html": {
+      "title": "How to recycle coil-bound or spiral-ring books",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Separate the coil/spiral binding from the pages and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-cups.html": {
+      "title": "How to recycle paper cups",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Pour out leftover liquids and wipe out any food residue with a napkin before recycling the cup."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-deodorant-tubes.html": {
+      "title": "How to recycle paper deodorant tubes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Wipe out deodorant tube of any residue before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-food-wrappers-and-bags.html": {
+      "title": "How to compost paper food wrappers and takeout bags",
+      "summary": "Disposal options: Blue cart or Community recycling depot or Green cart",
+      "options": [
+        {
+          "condition": "Mostly clean paper",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "A lot of grease, sauce and food chunks",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-labels-containers.html": {
+      "title": "How to recycle paper labels on containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove paper labels from plastic containers, glass jars and food cans where possible. Recycle each item separately in your blue cart."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-napkins-and-paper-towels.html": {
+      "title": "How to compost paper napkins and paper towels",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-parchment.html": {
+      "title": "How to compost parchment paper",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-shopping-gift-bags.html": {
+      "title": "How to recycle paper bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Reuse bags",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Bags with paper handles are ok to recycle as is."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-shredded.html": {
+      "title": "How to recycle shredded paper",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-straw.html": {
+      "title": "How to recycle paper straws",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Rinse out any food residue before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/paper-takeout-food-boxes.html": {
+      "title": "How to recycle paper takeout food boxes - plastic lining",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover food in your green cart for composting."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pasta-rice-grains.html": {
+      "title": "How to compost pasta, rice and grains",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pencil-shavings.html": {
+      "title": "How to dispose of pencil shavings",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pencils-crayons.html": {
+      "title": "How to extend the life of pencils, crayons and pencil crayons",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pens-and-markers.html": {
+      "title": "How to extend the life of pens and markers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "Extend the life of this item by reusing, selling, or donating",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/perfume.html": {
+      "title": "How to recycle perfume bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Unusable perfumes",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/personal-hygiene-items.html": {
+      "title": "How to dispose of personal hygiene items",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pet-food-and-treats.html": {
+      "title": "How to compost pet food and treats",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pet-food-bags.html": {
+      "title": "How to recycle pet food bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pet-hair-and-feathers.html": {
+      "title": "How to compost pet hair and feathers",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pet-waste-and-kitty-litter.html": {
+      "title": "How to compost pet waste and kitty litter",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/photographs.html": {
+      "title": "How to dispose of photographs",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-bags.html": {
+      "title": "How to recycle plastic food bags and wrappers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover food scraps into the compost.",
+        "Turn bags inside out to shake out crumbs."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-bedding-plant-pots.html": {
+      "title": "How to recycle bedding plant pots and trays",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put any dead plants and leftover dirt into your green cart for composting."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-bucket.html": {
+      "title": "How to recycle plastic buckets and pails",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Buckets up to 20 litres (five gallons) capacity are accepted in your blue cart."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-coffee-pods.html": {
+      "title": "How to recycle plastic coffee pods and capsules",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Empty out coffee grounds into the compost.",
+        "Remove the seal and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-compostable-takeout-containers.html": {
+      "title": "How to dispose of compostable plastic takeout containers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-cutlery.html": {
+      "title": "How to recycle plastic cutlery and plates",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-drink-cups.html": {
+      "title": "How to recycle plastic drink cups",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Plastic lids can stay on plastic cups.",
+        "Remove plastic straws and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-film-overwrap-shrink-wrap.html": {
+      "title": "How to recycle plastic film, overwrap and shrink wrap packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Plastic film must be clean. Rinse off any food residue.",
+        "Separate overwrap from other materials (e.g. cardboard flat) for recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-gift-cards.html": {
+      "title": "How to recycle gift cards",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Reusable gift cards",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-household-containers.html": {
+      "title": "How to recycle plastic household containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Plastic lids and pumps can stay on the empty container.",
+        "Clean containers before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-labels-containers.html": {
+      "title": "How to recycle plastic labels on containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Cut off plastic labels from plastic containers, glass jars and food cans and put the label in the garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-meat-tray.html": {
+      "title": "How to recycle plastic meat trays",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove all plastic film, meat tray liners and absorbent pads and put in the garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-mesh-food-bags.html": {
+      "title": "How to recycle plastic mesh bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-molded-packaging.html": {
+      "title": "How to recycle plastic molded packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-party-tray.html": {
+      "title": "How to recycle plastic party trays and food trays",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Wipe out icing, crumbs and other food residue with a napkin"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-polystyrene-foam.html": {
+      "title": "How to recycle foam packaging",
+      "summary": "Disposal options: Blue cart or Community recycling depot or City Eco Centre",
+      "options": [
+        {
+          "condition": "Recycling",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        },
+        {
+          "condition": "Foam recycling",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove absorbent pads from meat trays and put in garbage.",
+        "Remove all tape and labels on foam shipping packaging."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-rain-barrels.html": {
+      "title": "How to dispose of rain barrels and backyard composters",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-shipping-bags-bubble-mailers.html": {
+      "title": "How to recycle shipping bags, envelopes and bubble mailers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-shower-curtain.html": {
+      "title": "How to dispose of plastic shower curtains",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-takeout-food-containers.html": {
+      "title": "How to recycle plastic takeout food containers",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove any food scraps and put in the green cart for composting.",
+        "Rinse out container before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plastic-tupperware-food-storage.html": {
+      "title": "How to extend the life of food storage containers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/playdough.html": {
+      "title": "How to dispose of playdough",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/playing-cards.html": {
+      "title": "How to dispose of playing cards",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plumbing-pipes.html": {
+      "title": "How to dispose of plumbing parts and pipes",
+      "summary": "Disposal options: City Eco Centre or Special drop-off",
+      "options": [
+        {
+          "condition": "Large quantities of plumbing parts",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        },
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/plywood.html": {
+      "title": "How to dispose of plywood, particle board and OSB",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized plywood",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/poinsettias-and-holiday-plants.html": {
+      "title": "How to compost poinsettias and holiday plants",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/potato-chip-bags.html": {
+      "title": "How to recycle potato chip bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/potpourri.html": {
+      "title": "How to compost potpourri",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pots-pans-metal-cookware.html": {
+      "title": "How to extend the life of pots, pans and metal cookware",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Unusable metal cookware",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/power-tools.html": {
+      "title": "How to extend the life of power tools",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/prescription-bottles.html": {
+      "title": "How to recycle empty pill bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "For leftover drugs, pills and medicine see our prescription drugs page ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/prescription-drugs-and-other-medicine.html": {
+      "title": "How to safely dispose of prescription drugs and other medicine",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not dispose of medicine in the garbage, compost or down the sink or toilet as it can be harmful to the environment."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/price-tag.html": {
+      "title": "How to recycle price tags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove any plastic hooks, string, metal rivets, etc. and put them in the garbage.",
+        "Put tags made out of fabric in the garbage."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/printer-cartridges-and-toner.html": {
+      "title": "How to dispose of printer cartridges and toner",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/printer-scanner-fax-machine.html": {
+      "title": "How to extend the life of printers, scanners and fax machines",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clear all personal information from electronics prior to dropping off (e.g. wipe hard drives, clear SIM cards etc.)"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/produce-stickers.html": {
+      "title": "How to dispose of produce stickers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/propane-tanks-and-cylinders.html": {
+      "title": "How to safely dispose of propane tanks and cylinders",
+      "summary": "Disposal options: Household hazardous waste drop-off or Special drop-off",
+      "options": [
+        {
+          "condition": "Tanks and cylinders under 30lbs",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "Vehicle tanks",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do not puncture or crush propane tanks."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/pumpkins.html": {
+      "title": "How to compost pumpkins and jack-o'-lanterns",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/radioactive-waste.html": {
+      "title": "How to safely dispose of radioactive waste",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/real-christmas-trees-wreaths.html": {
+      "title": "How to compost real Christmas trees",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Seasonal Christmas tree drop-offs are available during the holiday season. See the Christmas tree composting page for more information."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/recreational-vehicles-utility-trailers-and-campers.html": {
+      "title": "How to dispose of recreational vehicles, utility trailers and campers",
+      "summary": "Disposal options: Special drop-off or City landfill",
+      "options": [
+        {
+          "condition": "Private recycling/disposal",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "City landfill disposal",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": [
+        "All liquids, sewage, refrigerators/appliances, gas and other tanks and tires must be removed in advance."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/resealable-peel-off-food-packaging.html": {
+      "title": "How to recycle resealable and peel-off food packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Empty leftover food scraps into the compost.",
+        "Remove the plastic seal where possible and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/reusable-shopping-bags.html": {
+      "title": "How to recycle reusable shopping bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Unusable bags",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/reusable-water-bottles.html": {
+      "title": "How to extend the life of reusable water bottles and baby bottles",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/ribbons-and-bows.html": {
+      "title": "How to extend the life of ribbons and bows",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/rocks.html": {
+      "title": "How to dispose of rocks",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized rocks",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/rubber-bands-staples-fasteners.html": {
+      "title": "How to extend the life of rubber bands, staples and fasteners",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/rubber-gloves.html": {
+      "title": "How to dispose of disposable gloves",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/safety-seal.html": {
+      "title": "How to recycle safety seals",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Recycle separately from the container."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sand.html": {
+      "title": "How to compost sand",
+      "summary": "Disposal options: Green cart or City landfill",
+      "options": [
+        {
+          "condition": "Small quantities of sand",
+          "destinations": [
+            "Green cart"
+          ]
+        },
+        {
+          "condition": "Large quantities of sand",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sandpaper.html": {
+      "title": "How to dispose of sandpaper",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sauces-dips-gravy.html": {
+      "title": "How to compost sauces, dips and gravy",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/scrap-fabric-yarn-thread.html": {
+      "title": "How to dispose of leftover scrap fabric, yarn and thread",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Unusable yarn and scrap fabrics",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/shaving-razor-blades.html": {
+      "title": "How to safely dispose of shaving razors and blades",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Or wrap the razor pieces in two layers of paper, put in a bag and tie closed."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/silica-gel-packets.html": {
+      "title": "How to dispose of silica gel packets",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/silicone.html": {
+      "title": "How to extend the life of silicone products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/single-serve-snack-containers.html": {
+      "title": "How to recycle single-serving snack cups",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove food seals and peel-off lids, wipe clean and put in recycling separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/single-serving-food-packet.html": {
+      "title": "How to recycle single-serving food packets",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/single-use-condiment-packets.html": {
+      "title": "How to recycle single-use condiment packets",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/small-bathroom-appliances.html": {
+      "title": "How to extend the life of small bathroom appliances",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage the equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/small-household-items.html": {
+      "title": "How to extend the life of cookware and small household items",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/small-kitchen-appliances.html": {
+      "title": "How to extend the life of small kitchen appliances",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove all food residue and cooking oil from appliance before taking to a drop-off location."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/smoke-detectors.html": {
+      "title": "How to dispose of smoke detectors",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/snacks-and-pastries.html": {
+      "title": "How to compost snacks and pastries",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/soap.html": {
+      "title": "How to dispose of soap and detergent",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sod-and-loam.html": {
+      "title": "How to compost sod and loam",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sofas-chairs-tables-beds.html": {
+      "title": "How to extend the life of sofas, chairs, tables and other furniture",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Old and broken furniture",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/solar-panels-residential-and-rv.html": {
+      "title": "How to safely dispose of residential solar panels",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Residents are responsible for unloading their own solar panels into the appropriate Eco Centre storage area.",
+        "For more information, please visit ARMA’s website ."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/soup-chili-stew.html": {
+      "title": "How to compost soup, chili, and stews",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/spices-herbs.html": {
+      "title": "How to compost herbs and spices",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Loose spice flakes must be bagged for dust control.",
+        "Remove spices from containers and plastic bags."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/spiral-cans.html": {
+      "title": "How to recycle spiral cans",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sponges-cleaners.html": {
+      "title": "How to dispose of sponges and cleaners",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/sports-equipment.html": {
+      "title": "How to extend the life of sports equipment",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/stand-up-pouch.html": {
+      "title": "How to recycle stand up pouches",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover food scraps into the compost."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/storage-bags-organizers.html": {
+      "title": "How to extend the life of storage bags and organizers",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/storebought-cookie-bag.html": {
+      "title": "How to recycle cookie bags",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Put leftover cookies and crumbs into the compost.",
+        "Remove any trays from the bag and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/street-sweeping.html": {
+      "title": "How to safely dispose of street sweepings",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "For your collector’s safety, place all bagged debris inside your black cart for removal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/string-twine-synthetic.html": {
+      "title": "How to extend the life of synthetic string and twine",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/string-twine.html": {
+      "title": "How to extend the life of natural fibre string and twine",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "Unusable natural string and twine",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/swiffer-cleaning-pads.html": {
+      "title": "How to dispose of disposable cleaning pads and dusters",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tablets-ipads.html": {
+      "title": "How to extend the life of tablets and iPads",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Clear all personal information from electronics prior to dropping off (e.g. wipe hard drives, clear SIM cards etc.)"
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/takeout-drink-tray.html": {
+      "title": "How to recycle takeout drink trays",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/takeout-paper-bag-window.html": {
+      "title": "How to recycle bakery boxes with windows",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Remove the plastic window and recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tampons.html": {
+      "title": "How to dispose of tampons and feminine products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Wrap soiled items in toilet paper or put in a garbage bag before disposing."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tape-adhesives-glue.html": {
+      "title": "How to dispose of tapes and glues",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tea-bags-coffee-filters.html": {
+      "title": "How to compost tea bags, coffee grounds and filters",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "Drain any excess liquids down the sink or pour leftover beverages into your green cart for composting as well."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/televisions.html": {
+      "title": "How to extend the life of televisions",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tetra-pak-cartons.html": {
+      "title": "How to recycle Tetra Pak cartons",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal.",
+        "Rinse the cartons before recycling.",
+        "Remove plugs and pull tabs to recycle separately."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/thermal-receipt-paper.html": {
+      "title": "How to recycle receipts (thermal paper)",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Remove staples, paperclips or other metal before recycling."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tile.html": {
+      "title": "How to dispose of tile",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities of tile",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tires.html": {
+      "title": "How to dispose of tires",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toilet-paper-facial-tissues.html": {
+      "title": "How to compost toilet paper and facial tissue",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "Saliva and mucus",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toilets-sinks-and-bathtubs.html": {
+      "title": "How to extend the life of toilets, sinks and bathtubs",
+      "summary": "Disposal options: Special drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "Usable toilets, sinks and bathtubs",
+          "destinations": [
+            "Special drop-off"
+          ]
+        },
+        {
+          "condition": "Unusable toilets, sinks and bathtubs",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tools-manual.html": {
+      "title": "How to extend the life of hand tools",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toothbrush.html": {
+      "title": "How to dispose of toothbrushes",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toothpaste.html": {
+      "title": "How to recycle toothpaste tubes",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Squeeze out as much toothpaste as possible before recycling. You do not need to cut open or rinse the tube."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toothpicks-and-popsicle-sticks.html": {
+      "title": "How to compost toothpicks and wooden utensils",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/toys.html": {
+      "title": "How to extend the life of toys",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/training-pads.html": {
+      "title": "How to dispose of pet training pads",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/travel-size-bottles.html": {
+      "title": "How to extend the life of travel-size bottles",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "Unusable travel-sized bottles",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/tv-devices-accessories.html": {
+      "title": "How to extend the life of TV devices and accessories",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Do NOT put electronics in your blue cart as these items can damage the equipment at the recycling facility."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/vacuum-cleaner-bags-dirt.html": {
+      "title": "How to dispose of vacuum cleaner bags and vacuum dirt",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/vacuum-sealed-packaging.html": {
+      "title": "How to recycle disposable vacuum sealed food packaging",
+      "summary": "Blue cart or Community recycling depot",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Blue cart",
+            "Community recycling depot"
+          ]
+        }
+      ],
+      "preparation": [
+        "Empty and clean before disposal."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/watches.html": {
+      "title": "How to extend the life of watches",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/water-refrigerator-filters.html": {
+      "title": "How to dispose of water and refrigerator filters",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Participating retailers",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/water-softener.html": {
+      "title": "How to dispose of water softener equipment and salt",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Water softener equipment",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/water-toys.html": {
+      "title": "How to dispose of water toys",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wax.html": {
+      "title": "How to extend the life of wax products",
+      "summary": "Black cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Black cart"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wearables-apple-watch-fitbit.html": {
+      "title": "How to dispose of fitness trackers and wearable technology",
+      "summary": "Special drop-off",
+      "options": [
+        {
+          "condition": "Manufacturer recycling or trade-in programs",
+          "destinations": [
+            "Special drop-off"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/weeds.html": {
+      "title": "How to compost weeds",
+      "summary": "Green cart",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Green cart"
+          ]
+        }
+      ],
+      "preparation": [
+        "If you have prohibited, noxious or invasive weeds , do NOT put in green cart."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/windshield-wiper-fluid-container.html": {
+      "title": "How to recycle windshield washer fluid containers",
+      "summary": "Disposal options: Household hazardous waste drop-off or City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "Household hazardous waste drop-off"
+          ]
+        },
+        {
+          "condition": "City Eco Centre",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wood-creosote-treated.html": {
+      "title": "How to dispose of creosote-treated wood (including railway ties, telephone poles, garden ties)",
+      "summary": "City landfill",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City landfill"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wood-pallets.html": {
+      "title": "How to dispose of pallets",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wood-pressure-treated.html": {
+      "title": "How to dispose of pressure-treated wood (including decking and fence boards)",
+      "summary": "City Eco Centre",
+      "options": [
+        {
+          "condition": "Large quantities and oversized treated wood",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": []
+    },
+    "https://www.calgary.ca/waste/what-goes-where/wood-untreated.html": {
+      "title": "How to compost untreated wood",
+      "summary": "Disposal options: Green cart or City Eco Centre",
+      "options": [
+        {
+          "condition": "Small quantities of untreated wood",
+          "destinations": [
+            "Green cart"
+          ]
+        },
+        {
+          "condition": "Large quantities and oversized untreated wood",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "Wood must be free of nails, screws, etc."
+      ]
+    },
+    "https://www.calgary.ca/waste/what-goes-where/yard-waste-general.html": {
+      "title": "How to compost yard and garden waste",
+      "summary": "Disposal options: Green cart or City Eco Centre",
+      "options": [
+        {
+          "condition": "Small quantities of yard and garden waste",
+          "destinations": [
+            "Green cart"
+          ]
+        },
+        {
+          "condition": "Large quantities of yard and garden waste",
+          "destinations": [
+            "City Eco Centre"
+          ]
+        }
+      ],
+      "preparation": [
+        "You can also leave grass clippings on the lawn to naturally decompose and keep your lawn green."
+      ]
+    }
+  }
+}

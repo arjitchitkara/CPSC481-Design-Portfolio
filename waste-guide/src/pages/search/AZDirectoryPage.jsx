@@ -45,17 +45,17 @@ export default function AZDirectoryPage() {
         <h2>{letter === "#" ? "Numbers and symbols" : letter}</h2>
         <p>{entries.length} {entries.length === 1 ? "item" : "items"}</p>
       </div>
-      <p className="directory-note">City of Calgary items open their official instructions in a new tab.</p>
+      <p className="directory-note">Choose an item to see its disposal action and preparation.</p>
 
       {entries.length ? (
         <ul className="directory-list">
           {entries.map((item) => (
             <li key={item.id || `${item.cityUrl}-${item.name}`}>
               {item.cityUrl ? (
-                <a href={item.cityUrl} target="_blank" rel="noreferrer">
+                <Link to={`/city-item/${item.cityId}`}>
                   <span>{item.name}</span>
-                  <span className="directory-list__source">Calgary.ca ↗</span>
-                </a>
+                  <span className="directory-list__source">View instructions</span>
+                </Link>
               ) : (
                 <Link to={`/item/${item.id}`}>
                   <span>{item.name}</span>

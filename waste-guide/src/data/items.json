@@ -67,11 +67,27 @@
     "carts": ["blue", "green"],
     "synonyms": ["pizza", "takeout box", "greasy box", "pizza cardboard", "food box"],
     "preparation": "Remove liners and leftover food. Tear off clean sections from greasy sections.",
-    "whereItGoes": "Clean cardboard: blue cart recycling. Greasy or food-soiled cardboard: green cart organics.",
+    "whereItGoes": "Clean or slightly greasy box: blue cart recycling. Box with lots of grease, sauce, or food: green cart organics.",
     "prepImageLabel": "Pizza box",
     "whereImageLabel": "Blue cart and green cart diagram",
     "needsDropOff": false,
-    "warning": { "type": "warning", "text": "Condition changes where this goes. Grease or food on it means green cart." }
+    "warning": { "type": "warning", "text": "Condition changes where this goes. Lots of grease, sauce, or food means green cart; some grease is okay in the blue cart." },
+    "sourceUrl": "https://www.calgary.ca/waste/what-goes-where/cardboard-pizza-boxes.html"
+  },
+  {
+    "id": "pizza-box-liner",
+    "name": "Pizza box liner",
+    "letter": "P",
+    "description": "The corrugated cardboard or parchment paper liner inside a pizza box.",
+    "summary": "Pizza liner · Green cart composting",
+    "cart": "green",
+    "synonyms": ["pizza liner", "pizza parchment", "pizza cardboard liner"],
+    "preparation": "Remove the liner from the pizza box. Separate any leftover food.",
+    "whereItGoes": "Put the pizza box liner in the green cart for composting.",
+    "prepImageLabel": "Pizza box liner",
+    "whereImageLabel": "Green cart diagram",
+    "needsDropOff": false,
+    "sourceUrl": "https://www.calgary.ca/waste/what-goes-where/cardboard-pizza-boxes.html"
   },
   {
     "id": "banana-peel",

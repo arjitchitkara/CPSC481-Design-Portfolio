@@ -98,6 +98,8 @@ Then open a Pull Request on GitHub into `main`. The setup person reviews and mer
 
 Items live in `src/data/items.json`. Field meanings are listed at the top of `src/data/index.js`. To add an item, copy an existing one and change the values. The `id` becomes the URL (`/item/your-id`). Flask picks up new items automatically after a restart.
 
+Search also uses saved City of Calgary A–Z item names (`src/data/city-index.json`) and short disposal guidance (`src/data/city-guidance.json`). These files let results and item instructions work inside the prototype without requesting Calgary.ca for every search. To refresh the guidance, install `beautifulsoup4` and run `python src/data/sync_city_guidance.py`. Review the generated actions against the City pages before presenting; each item page links to its current source. Special-item drop-off locations are handled separately by the drop-off flow.
+
 Locations live in `src/data/locations.json`. `mapPosition` is where the pin sits on the placeholder map, as a percentage from the left (`x`) and top (`y`).
 
 ## Passing information between pages
